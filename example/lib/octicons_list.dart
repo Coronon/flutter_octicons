@@ -1058,6 +1058,8 @@ const List<IconInfo> octicons = [
   IconInfo(name: "webhook-16", icon: OctIcons.webhook_16, size: 16),
   IconInfo(name: "workflow-16", icon: OctIcons.workflow_16, size: 16),
   IconInfo(name: "workflow-24", icon: OctIcons.workflow_24, size: 24),
+  IconInfo(name: "workflow-ai-16", icon: OctIcons.workflow_ai_16, size: 16),
+  IconInfo(name: "workflow-ai-24", icon: OctIcons.workflow_ai_24, size: 24),
   IconInfo(name: "wrap-16", icon: OctIcons.wrap_16, size: 16),
   IconInfo(name: "wrap-24", icon: OctIcons.wrap_24, size: 24),
   IconInfo(name: "x-12", icon: OctIcons.x_12, size: 12),

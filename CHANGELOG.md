@@ -1,3 +1,7 @@
+## 1.89.0
+
+- Update icons to upstream SHA 'f196375f1999217b2606523b984c688b42b735a2'
+
 ## 1.88.0
 
 - Update icons to upstream SHA 'e320b0f66a7ac40399af9d92d37ada8762f3b9ea'
